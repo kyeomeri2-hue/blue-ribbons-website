@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cute Blue Ribbons</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>Welcome 🎀</h1>
+    <p>This is a simple website with a cute blue ribbon background.</p>
+    <p>You did this — seriously.</p>
+  </div>
+</body>
+</html>
